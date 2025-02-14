@@ -6,7 +6,7 @@ Welcome to the TARS-AI Wiki! This Wiki provides detailed information about TARS-
 * [Software Stack](./Software-Stack)
 * [Build Modifications](./Build-Modifications)
 * [Wiring Guide](./Wiring-Guide)
-* [Touchscreen-Calibration](./Touchscreen-Calibration)
+* [Touchscreen Calibration](./Touchscreen-Calibration)
 * License
 * Contributing
 * Additional Resources
