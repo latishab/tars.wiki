@@ -35,10 +35,10 @@ TARS-AI is a project aimed at recreating the TARS robot from the movie Interstel
 
 ## Getting Started
 To get started with the TARS-AI project, please refer to the following pages:
-* Hardware Requirements
-* Software Stack
-* Wiring Guide
-* Touchscreen Calibration
+* [Hardware Requirements](./Hardware-Requirements)
+* [Software Stack](./Software-Stack)
+* [Wiring Guide](./Wiring-Guide)
+* [Touchscreen-Calibration](./Touchscreen-Calibration)
 For detailed setup and installation instructions, see the [`ENVSETUP.md`](./ENVSETUP.md) file in the repository.
 
 ## Community and Support
@@ -87,10 +87,3 @@ As we continue to build and expand upon the TARS project, below are the guidelin
 - Foster an open and respectful community by maintaining transparency in crediting the work of all contributors.
 
 These guidelines ensure that the TARS project respects the intellectual property of the original creators while fostering a collaborative and innovative community. Let’s work together to keep this project thriving and inspiring!
-
-
-
-
-
-
-
