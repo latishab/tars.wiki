@@ -2,11 +2,11 @@
 Welcome to the TARS-AI Wiki! This Wiki provides detailed information about TARS-AI project, a recreation of the TARS robot from Interstellar, featuring AI capabilities and servo-drive movement.
 
 ## Table of Contents
-* Hardware Requirements
-* Software Stack
-* Build Modifications
-* Wiring Guide
-* Touchscreen Calibration
+* [Hardware Requirements](./Hardware-Requirements)
+* [Software Stack](./Software-Stack)
+* [Build Modifications](./Build-Modifications)
+* [Wiring Guide](./Wiring-Guide)
+* [Touchscreen-Calibration](./Touchscreen-Calibration)
 * License
 * Contributing
 * Additional Resources
@@ -39,6 +39,7 @@ To get started with the TARS-AI project, please refer to the following pages:
 * [Software Stack](./Software-Stack)
 * [Wiring Guide](./Wiring-Guide)
 * [Touchscreen-Calibration](./Touchscreen-Calibration)
+
 For detailed setup and installation instructions, see the [`ENVSETUP.md`](./ENVSETUP.md) file in the repository.
 
 ## Community and Support
